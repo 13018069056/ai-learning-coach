@@ -1,0 +1,13 @@
+﻿ollama>=0.4.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=24.0.0
+ruff>=0.1.0
+gradio>=4.0.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+loguru>=0.7.0
+click>=8.1.0
